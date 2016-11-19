@@ -1,4 +1,4 @@
-= Home Automation with the Raspberry Pi =
+# Home Automation with the Raspberry Pi #
 
 The title says it all!
 
@@ -6,7 +6,7 @@ The intent of this project is to empower a [Raspberry Pi](https://www.raspberryp
 
 This is a new project and in a huge state of flux.
 
-Technologies used:
+#### Technologies used ####
 
   * Node.js with Express
   * Google Translate (for TTS)
