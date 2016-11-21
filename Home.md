@@ -12,3 +12,5 @@ View the [Issues Page](../issues) for coding work to be done. Understand this is
   * Google Translate (for TTS)
   * IFTTT for triggering events
   * SmartThings Hub
+
+Test
